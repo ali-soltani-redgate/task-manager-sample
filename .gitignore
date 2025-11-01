@@ -1,0 +1,100 @@
+# Node / TypeScript monorepo ignore file
+
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist/
+/build/
+/.next/
+/out/
+coverage/
+.temp/
+.tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing / screenshots
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+.vitest/
+.jest-cache/
+
+# Misc caches
+/.turbo/
+/.nx/
+/.cache/
+.cache/
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package managers
+.pnp*
+
+# Generated API clients (can be re-created)
+**/generated/
+
+# Prisma / DB
+prisma/*.db
+
+# Build artifacts from infrastructure
+infrastructure/**/terraform.tfstate*
+
+# Storybook
+.storybook-out/
+
+# React Native / Mobile (if added later)
+android/
+ios/
+
+# Docker artifacts
+**/.docker-cache/
+
+# Lock overrides (optional) - comment out if you want them committed
+# pnpm-lock.yaml
+# yarn.lock
+# package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+*.sqlite3
+*.egg-info/
+build/
+dist/
+coverage.xml
+htmlcov/
+/.ruff_cache/
+/.tox/
+/.benchmarks/
