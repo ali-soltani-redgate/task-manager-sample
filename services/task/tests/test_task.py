@@ -1,16 +1,14 @@
+
+
+from services.task.src.TaskService import TaskService
+
+
 class TestTaskService:
-    def test_create_task(self):
-        # Example assertion to prove discovery works
-        assert True
-
-    def test_get_task(self):
-        pass
-
-    def test_update_task(self):
-        pass
-
-    def test_delete_task(self):
-        pass
-
-    def test_list_tasks(self):
-        pass
+    def test_create_task_with_valid_data_should_return_task_with_valid_id_title_and_description(self):
+        # Test creating a new task with valid data
+        task_service = TaskService()
+        created_task = task_service.create_task(
+            title="Test Task", description="This is a test task.")
+        assert created_task.id is not None
+        assert created_task.title == "Test Task"
+        assert created_task.description == "This is a test task."
